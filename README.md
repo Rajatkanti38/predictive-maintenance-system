@@ -7,6 +7,11 @@ An end-to-end Machine Learning project that predicts potential machine failures 
 Unexpected machine failures can cause production delays and maintenance costs. This project uses machine learning to identify potential failures based on machine operating conditions.
 
 The application allows users to enter machine parameters and receive a predicted failure probability and risk classification.
+## Application Preview
+## 📸 Application Preview
+
+![Predictive Maintenance Dashboard](assets/dashboard.png)
+
 
 ## Dataset
 
